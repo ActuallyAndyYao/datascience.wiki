@@ -1,2 +1,1 @@
-Welcome to the datascience wiki!
-### so this is the thing?
+So this is the place to write up things?
